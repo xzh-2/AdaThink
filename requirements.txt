@@ -1,0 +1,18 @@
+# AdaThink - 轻量级自适应推理框架
+# Python >= 3.10
+
+# vLLM 推理框架
+vllm>=0.4.0
+
+# HuggingFace 工具链
+datasets>=2.14.0
+transformers>=4.40.0
+torch>=2.1.0
+
+# 数据分析与可视化
+numpy>=1.24.0
+matplotlib>=3.7.0
+scipy>=1.10.0
+
+# 工具库
+tqdm>=4.65.0
